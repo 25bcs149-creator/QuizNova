@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Quiz in progress | QuizNova</title><link rel="stylesheet" href="../css/style.css"><script src="../javascript/script.js" defer></script></head>
+<body data-page="quiz">
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation"><a class="brand" href="index.html"><span class="brand-mark">Q</span> QuizNova</a><a class="button button-small button-outline" href="dashboard.html">Exit quiz</a></nav></header>
+  <main class="container quiz-page"><div class="quiz-heading"><div><p class="eyebrow" id="quiz-category-label">QUIZ</p><h1 id="quiz-title">Loading quiz...</h1></div><div class="timer" aria-live="polite"><span>◷</span><div><small>TIME LEFT</small><strong id="quiz-timer">10:00</strong></div></div></div>
+    <div class="progress-meta"><span id="question-count">Question 1 of 10</span><span id="progress-percent">10%</span></div><div class="progress-track"><div class="progress-fill" id="quiz-progress"></div></div>
+    <section class="question-card" aria-live="polite"><div class="question-top"><span class="question-number" id="question-number">01</span><span class="question-type" id="question-type">MULTIPLE CHOICE</span></div><h2 id="question-text">Loading your question...</h2><div class="answer-list" id="answer-options"></div><div class="lifeline-row"><button class="lifeline-button" id="hint-button" type="button">Hint <span id="hint-count">0 / 3 used</span></button><button class="lifeline-button" id="fifty-fifty-button" type="button">50:50 <span>one use</span></button><button class="lifeline-button" id="bookmark-button" type="button">☆ Bookmark</button></div><p class="hint-message" id="hint-message" aria-live="polite" hidden></p><div class="question-actions"><button class="button button-quiet" id="previous-question" type="button">← Previous</button><button class="button button-primary" id="next-question" type="button">Next question →</button><button class="button button-primary" id="submit-quiz" type="button" hidden>Submit quiz ✓</button></div></section>
+    <div class="question-nav-wrap"><p>Jump to a question</p><div class="question-nav" id="question-nav"></div><div class="legend"><span><i class="legend-dot answered-dot"></i> Answered</span><span><i class="legend-dot"></i> Not answered</span></div></div>
+  </main>
+  <footer class="quiz-footer">Your answers are saved in this quiz session. You can review them after submitting.</footer>
+</body></html>
